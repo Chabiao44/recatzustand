@@ -25,4 +25,4 @@ export default function CourseList() {
       )}
     </div>
   );
-}z
+}
